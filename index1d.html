@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Grupo D</title>
+
+    <!-- Bootstrap (misma versión para CSS y JS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tu CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="top d-flex align-items-center">
+            <img class="logo" src="https://img.freepik.com/premium-vector/logo-minimalista-ilustracion-caricatura-barberia-mens-salon-hair-salon-corte-de-cabello_578288-567.jpg?semt=ais_hybrid&w=740&q=80" alt="Logo Barbería Grupo D">
+            <div class="headerText">
+                <h1>Barbería Grupo D</h1>
+                <p>Servicio de calidad al mejor precio</p>
+            </div>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#categorias">Servicios</a></li>
+                <li><a href="#productos">Destacados</a></li>
+                <li><a href="indexagendagdv1.html" target="_blank">Agendar</a></li>
+                <li><a href="#footer">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CARRUSEL -->
+    <div id="carouselpro" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselpro" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselpro" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselpro" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="https://images.squarespace-cdn.com/content/v1/5fd787d32a8a4a2604b22b5d/a1a982a2-8886-4017-a735-3fde5aeab145/msbs-barbershop-perspective-22000.jpg" class="d-block w-100" alt="Corte de cabello">
+                <div class="carousel-caption">
+                    <h5>Cortes</h5>
+                    <p>Corte estándar</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4sqphhk4MlajzKexvCxpaAaiVwxzIoHpK-w&s" class="d-block w-100" alt="Afeitado de barba">
+                <div class="carousel-caption">
+                    <h5>Barbas</h5>
+                    <p>Afeitado y perfilado</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://www.mensroombarbershop.com/wp-content/uploads/2023/10/A1580-Mens-Room-Barber-Shop-HERO.jpg" class="d-block w-100" alt="Corte y barba">
+                <div class="carousel-caption">
+                    <h5>Combo</h5>
+                    <p>Corte + barba</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselpro" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselpro" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+    <!-- HERO -->
+    <section class="hero text-center" id="inicio">
+        <h2>TU ESTILO, NUESTRA PASIÓN</h2>
+        <p>Ofrecemos cortes y afeitados con estilo en un ambiente relajado.</p>
+        <a href="indexagendagdv1.html" class="btn btn-dark">Agendar cita</a>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section class="container text-center" id="categorias">
+        <h2 class="section-title">NUESTRAS CATEGORÍAS</h2>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="category-card">
+                    <div class="category-image">✂️</div>
+                    <h3>Cortes Estándar</h3>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="category-card">
+                    <div class="category-image">⭐</div>
+                    <h3>Cortes VIP</h3>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="category-card">
+                    <div class="category-image">🧔</div>
+                    <h3>Barba y Otros</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="container" id="productos">
+        <h2 class="section-title text-center">SERVICIOS DESTACADOS</h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuO_aUYNLU3BxQD4kBRK4wiCbzeykwWIA7pg&s" alt="Corte estándar" loading="lazy">
+                    <h3>Corte Estándar</h3>
+                    <p>Corte personalizado con lavado y peinado.</p>
+                    <div class="product-price">$25.000</div>
+                    <a href="indexagendagdv1.html" class="btn btn-dark">Agendar</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQu9tRqTFPCVlJ5atQ5_45Y92fl_RM2sdgjQ&s" alt="Afeitado con toalla caliente" loading="lazy">
+                    <h3>Afeitado Premium</h3>
+                    <p>Afeitado con toalla caliente y aceites.</p>
+                    <div class="product-price">$29.000</div>
+                    <a href="indexagendagdv1.html" class="btn btn-dark">Agendar</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWun2xjaunzgWvE4HHJ8ZuDvwhDbjsE_5qXA&s" alt="Perfilado de barba" loading="lazy">
+                    <h3>Barba Premium</h3>
+                    <p>Perfilado con exfoliación y cuidado facial.</p>
+                    <div class="product-price">$35.000</div>
+                    <a href="indexagendagdv1.html" class="btn btn-dark">Agendar</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h3>Barbería Grupo D</h3>
+                    <p>Agenda tu cita ahora</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#categorias">Servicios</a></li>
+                        <li><a href="#productos">Destacados</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h4>Síguenos</h4>
+                    <a href="https://www.facebook.com/" target="_blank">Facebook</a><br>
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a><br>
+                    <a href="https://x.com/" target="_blank">X</a>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-3">
+                <p>&copy; 2025 Barbería Grupo D</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JS Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
